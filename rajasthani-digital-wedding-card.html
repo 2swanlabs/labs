@@ -11,8 +11,14 @@
 <link rel="alternate" hreflang="x-default" href="https://www.2swan.in/rajasthani-digital-wedding-card.html">
 <meta name="author" content="2 Swan Labs">
 <meta name="geo.region" content="IN-CH"><meta name="geo.placename" content="Chandigarh">
-<link rel="icon" type="image/png" href="2Swan_Favicon_32.jpg">
-<link rel="apple-touch-icon" href="2Swan-Icon.png">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon-48x48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="android-chrome-192x192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
 <meta name="theme-color" content="#0a0a08">
 <meta property="og:type" content="product">
 <meta property="og:url" content="https://www.2swan.in/rajasthani-digital-wedding-card.html">
@@ -73,7 +79,8 @@
     "https://twitter.com/2SwanLabs",
     "https://youtube.com/@2Swan",
     "https://linkedin.com/company/2swanlabs"
-   ]
+   ],
+   "description": "2 Swan Labs is a digital growth studio in Chandigarh, India, building premium custom-made websites, including wedding invitation websites."
   },
   {
    "@type": "WebPage",
@@ -121,7 +128,7 @@
    "@type": "Product",
    "@id": "https://www.2swan.in/rajasthani-digital-wedding-card.html#product",
    "name": "Rajasthan Wedding Wedding Card Website",
-   "description": "Rajasthani online wedding card in embroidery style: a royal marriage invitation website with video, events and RSVP, shared on WhatsApp. Price ₹3,000.",
+   "description": "Rajasthani online wedding card in embroidery style: a royal marriage invitation website with video, events and RSVP, shared on WhatsApp. Price ₹3,000. Premium, custom-made wedding invitation website with limited availability.",
    "image": [
     "https://www.2swan.in/wedding-assets/og-rajasthani-digital-wedding-card.jpg",
     "https://www.2swan.in/wedding-assets/rajasthani-digital-wedding-card.jpg",
@@ -141,10 +148,43 @@
     "url": "https://www.2swan.in/rajasthani-digital-wedding-card.html",
     "priceCurrency": "INR",
     "price": "3000",
-    "availability": "https://schema.org/InStock",
+    "availability": "https://schema.org/LimitedAvailability",
     "itemCondition": "https://schema.org/NewCondition",
     "seller": {
      "@id": "https://www.2swan.in/#business"
+    },
+    "shippingDetails": {
+     "@type": "OfferShippingDetails",
+     "shippingRate": {
+      "@type": "MonetaryAmount",
+      "value": 0,
+      "currency": "INR"
+     },
+     "shippingDestination": {
+      "@type": "DefinedRegion",
+      "addressCountry": "IN"
+     },
+     "deliveryTime": {
+      "@type": "ShippingDeliveryTime",
+      "handlingTime": {
+       "@type": "QuantitativeValue",
+       "minValue": 1,
+       "maxValue": 2,
+       "unitCode": "DAY"
+      },
+      "transitTime": {
+       "@type": "QuantitativeValue",
+       "minValue": 0,
+       "maxValue": 0,
+       "unitCode": "DAY"
+      }
+     }
+    },
+    "hasMerchantReturnPolicy": {
+     "@type": "MerchantReturnPolicy",
+     "applicableCountry": "IN",
+     "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+     "merchantReturnLink": "https://www.2swan.in/rajasthani-digital-wedding-card.html#refund-policy"
     }
    },
    "subjectOf": {
@@ -173,6 +213,22 @@
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "It is a digital wedding invitation built as a website. Guests tap to open a cinematic video invitation, then scroll through your events, the couple’s photos and an RSVP. Rajasthan Wedding is the design: royal & colourful."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is a wedding invitation website different from a wedding invitation card?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. A wedding invitation card is usually a single image or PDF. A wedding invitation website is a card that opens as a web page, with a video, your events, photos and an RSVP, and you share one link on WhatsApp."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is this a ready-made template or a custom-made wedding invitation website?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is custom-made. Each design is a premium starting point that we customise with your names, date, events, venue and photos. We take a limited number of wedding invitation projects at a time, so each one gets personal attention."
      }
     },
     {
@@ -212,7 +268,7 @@
      "name": "How long does it take?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Your invitation is ready within 48 hours after payment and details."
+      "text": "Your invitation is ready within 24 to 48 hours after payment and details. We confirm the exact time when you place your order."
      }
     },
     {
@@ -639,17 +695,18 @@ nav.solid { padding: 11px 20px; }
 </head>
 <body class="p">
 <nav id="nav" class="solid" aria-label="Main">
-  <a href="index.html" class="nav-logo"><img src="2Swan-Icon.png" alt="" width="60" height="59">2 Swan Labs</a>
+  <a href="https://2swan.in" class="nav-logo"><img src="2Swan-Icon.png" alt="" width="60" height="59">2 Swan Labs</a>
   <div class="nav-links">
-    <a href="index.html" class="nav-home-link" title="Home" aria-label="Home">
+    <a href="https://2swan.in" class="nav-home-link" title="Home" aria-label="Home">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9.5z"/><polyline points="9 21 9 12 15 12 15 21"/></svg>
     </a>
-    <a href="index.html#intro-sec">About</a>
-    <a href="index.html#services">Services</a>
-    <a href="index.html#services">AI Tools</a>
-    <a href="index.html#industries">Industries</a>
-    <a href="index.html#portfolio">Portfolio</a>
-    <a href="index.html#cta" class="nav-btn">Contact</a>
+    <a href="https://2swan.in/#intro-sec">About</a>
+    <a href="https://2swan.in/#services">Services</a>
+    <a href="https://2swan.in/#services">AI Tools</a>
+    <a href="https://2swan.in/#industries">Industries</a>
+    <a href="https://2swan.in/#portfolio">Portfolio</a>
+    <a href="digital-wedding-cards.html">Wedding Cards</a>
+    <a href="https://2swan.in/#cta" class="nav-btn">Contact</a>
   </div>
   <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
     <span></span>
@@ -658,17 +715,18 @@ nav.solid { padding: 11px 20px; }
   </button>
 </nav>
 <div class="mobile-nav" id="mobile-nav" role="navigation" aria-label="Mobile menu">
-  <a href="index.html" class="mob-link">
+  <a href="https://2swan.in" class="mob-link">
     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9.5z"/><polyline points="9 21 9 12 15 12 15 21"/></svg>
     Home
   </a>
-  <a href="index.html#intro-sec" class="mob-link">About</a>
-  <a href="index.html#services" class="mob-link">Services</a>
-  <a href="index.html#services" class="mob-link">AI Tools</a>
-  <a href="index.html#industries" class="mob-link">Industries</a>
-  <a href="index.html#portfolio" class="mob-link">Portfolio</a>
-  <a href="index.html#blog" class="mob-link">Journal</a>
-  <a href="index.html#cta" class="mob-link">Contact</a>
+  <a href="https://2swan.in/#intro-sec" class="mob-link">About</a>
+  <a href="https://2swan.in/#services" class="mob-link">Services</a>
+  <a href="https://2swan.in/#services" class="mob-link">AI Tools</a>
+  <a href="https://2swan.in/#industries" class="mob-link">Industries</a>
+  <a href="https://2swan.in/#portfolio" class="mob-link">Portfolio</a>
+  <a href="digital-wedding-cards.html" class="mob-link">Wedding Cards</a>
+  <a href="https://2swan.in/#blog" class="mob-link">Journal</a>
+  <a href="https://2swan.in/#cta" class="mob-link">Contact</a>
   <div class="mob-contact">
     <div class="mob-contact-label">Get in Touch</div>
     <a href="mailto:2swanlabs@gmail.com">2swanlabs@gmail.com</a>
@@ -684,7 +742,7 @@ nav.solid { padding: 11px 20px; }
     </div>
   </div>
   <div>
-    <div class="crumbs" role="navigation" aria-label="Breadcrumb"><a href="index.html">Home</a> › <a href="digital-wedding-cards.html">Digital Wedding Cards</a> › Rajasthan Wedding</div>
+    <div class="crumbs" role="navigation" aria-label="Breadcrumb"><a href="https://2swan.in">Home</a> › <a href="digital-wedding-cards.html">Digital Wedding Cards</a> › Rajasthan Wedding</div>
     <p class="lb" style="margin-bottom:8px">Digital wedding card · Website invitation</p>
     <h1>Rajasthani Online Wedding Card, Embroidery Style</h1>
     <p class="tag">Wedding card website · Royal &amp; colourful</p>
@@ -695,28 +753,30 @@ nav.solid { padding: 11px 20px; }
     <p class="dsc">Rajasthan Wedding is a royal, colourful online wedding card in embroidery style, built as a wedding invitation website. Guests tap to open a cinematic video, then explore your events, venue and photos and confirm attendance with RSVP, all from one WhatsApp link. A good fit for Rajasthani marriages and anyone who wants a marriage invitation card online with the colour and heritage of Rajasthan.</p>
     <h2 style="font-size:20px;margin:26px 0 4px">What’s included in your online wedding card</h2>
     <ul class="ul"><li>Tap-to-open reveal animation</li><li>Cinematic high-quality video</li><li>Events with dates &amp; venues</li><li>Bride &amp; groom photo gallery</li><li>RSVP for your guests</li><li>One link for every guest, no app needed</li><li>Your own invitation link, like 2swanlabs.github.io/yournames (custom domain optional, on request)</li></ul>
+    <div class="about"><h2 style="font-size:20px;margin:26px 0 6px">A premium, custom-made service</h2><p class="dsc" style="margin-top:0">Every wedding invitation website is custom-made by the 2 Swan Labs team in Chandigarh for your names, events, venue and photos, and delivered as your own link. We take a limited number of wedding invitation projects at a time, so each one gets personal attention.</p></div>
     <section class="ord" id="order" aria-labelledby="how">
       <h2 id="how">How to order your online wedding card</h2>
-      <div class="os"><span class="n">1</span><div><h3>Message us on WhatsApp</h3><p>Tap the green button. Your design and price are already filled in.</p></div></div>
-      <div class="os"><span class="n">2</span><div><h3>Pay and send your details</h3><p>Pay by UPI, then send us your names, date, venue and photos.</p>
-        <a class="btn b-d" id="ua" style="display:none"></a>
-        <div class="upi"><span>UPI ID: yourupi@bank</span><button type="button" id="cp">Copy</button></div>
-        <span class="btn b-o soon">Online checkout · coming soon</span></div></div>
-      <div class="os"><span class="n">3</span><div><h3>Get your invitation link</h3><p>Your personalised invitation is ready within 48 hours after payment. One link for all your guests, like 2swanlabs.github.io/yournames.</p></div></div>
+      <div class="os"><span class="n">1</span><div><h3>Message us on WhatsApp</h3><p>Click the Order on WhatsApp button. Your design and card details are already filled in.</p></div></div>
+      <div class="os"><span class="n">2</span><div><h3>Pay and send your details</h3><p>Pay by UPI, and send us your names, date, venue and photos. Talk to our team.</p>
+        <div class="upi"><span>UPI ID on request</span></div>
+        <span class="btn b-o soon">Razorpay payment gateway also coming soon</span></div></div>
+      <div class="os"><span class="n">3</span><div><h3>Get your invitation website link</h3><p>Your personalised wedding invitation website is ready within 48 hours after payment. One link for all your guests, like 2swanlabs.github.io/yournames.</p></div></div>
     </section>
     <div class="info">
       <div><small>Who you are buying from</small>2 Swan Labs, Digital Growth Studio<br>Chandigarh, India<br>Mon–Sat, 10am–7pm IST</div>
       <div><small>Talk to a person</small><a href="https://wa.me/919988067867" target="_blank" rel="noopener">WhatsApp +91 99880 67867</a><br><a href="mailto:2swanlabs@gmail.com">2swanlabs@gmail.com</a><br><a href="https://instagram.com/2SwanLabs" target="_blank" rel="noopener">instagram.com/2SwanLabs</a></div>
     </div>
     <div class="pol"><h2 style="font-size:20px;margin:0 0 10px">Questions about Rajasthan Wedding</h2><details><summary>What is the Rajasthan Wedding wedding card website?</summary><p>It is a digital wedding invitation built as a website. Guests tap to open a cinematic video invitation, then scroll through your events, the couple’s photos and an RSVP. Rajasthan Wedding is the design: royal &amp; colourful.</p></details>
+<details><summary>Is a wedding invitation website different from a wedding invitation card?</summary><p>Yes. A wedding invitation card is usually a single image or PDF. A wedding invitation website is a card that opens as a web page, with a video, your events, photos and an RSVP, and you share one link on WhatsApp.</p></details>
+<details><summary>Is this a ready-made template or a custom-made wedding invitation website?</summary><p>It is custom-made. Each design is a premium starting point that we customise with your names, date, events, venue and photos. We take a limited number of wedding invitation projects at a time, so each one gets personal attention.</p></details>
 <details><summary>How much does it cost?</summary><p>The Rajasthan Wedding wedding card website costs ₹3,000, a one-time price with no hidden charges.</p></details>
 <details><summary>How do I order?</summary><p>Tap Order on WhatsApp, pay by UPI, then send us your names, wedding date, venue and photos. We build your website and send you the link.</p></details>
 <details><summary>How do guests open it?</summary><p>You share one link on WhatsApp or Instagram. It opens on any phone with no app to install. Guests tap to open the invitation, watch the video, see your events and photos, and RSVP.</p></details>
 <details><summary>What will my invitation link look like?</summary><p>Your invitation gets its own web address, for example 2swanlabs.github.io/yournames. A custom domain (optional) is available on request only.</p></details>
-<details><summary>How long does it take?</summary><p>Your invitation is ready within 48 hours after payment and details.</p></details>
+<details><summary>How long does it take?</summary><p>Your invitation is ready within 24 to 48 hours after payment and details. We confirm the exact time when you place your order.</p></details>
 <details><summary>Can I ask for changes?</summary><p>Yes. 2 rounds of changes are included.</p></details>
-      <details><summary>Refund policy</summary><p>Each card is customised for you, so payments are non-refundable once design work has started. If we are unable to deliver your card, you get a full refund.</p></details>
-      <details><summary>Is it safe to pay?</summary><p>Yes. 2 Swan Labs is a studio in Chandigarh that you can call, WhatsApp or email at any time. We never ask for card numbers, PINs or OTPs on chat. Pay only to the UPI ID or Razorpay checkout shown on this page.</p></details></div>
+      <details id="refund-policy"><summary>Refund policy</summary><p>If you have paid and we have not started your project, you get a full refund. Once work has started there is no refund, because your website is built and delivered within 24 to 48 hours.</p></details>
+      <details><summary>Is it safe to pay?</summary><p>Yes. 2 Swan Labs is a studio in Chandigarh that you can call, WhatsApp or email at any time. We never ask for card numbers, PINs or OTPs on chat. Pay only to the UPI ID that our team shares with you on WhatsApp.</p></details></div>
   </div>
 </main>
 <section class="sec off"><div class="w"><p class="lb">More designs</p><h2>Other wedding card <em class="s">websites</em></h2><div class="rel">
@@ -752,26 +812,27 @@ nav.solid { padding: 11px 20px; }
     <div class="f-col">
       <div class="f-col-t">Services</div>
       <ul>
-        <li><a href="index.html#services">Website Design</a></li>
-        <li><a href="index.html#services">SEO &amp; Local SEO</a></li>
-        <li><a href="index.html#services">Google &amp; Meta Ads</a></li>
-        <li><a href="index.html#services">Social Media</a></li>
-        <li><a href="index.html#services">Video Editing</a></li>
-        <li><a href="index.html#services">AI Automation</a></li>
-        <li><a href="index.html#services">Copywriting</a></li>
-        <li><a href="index.html#services">Graphic Design</a></li>
-        <li><a href="index.html#services">E-Commerce</a></li>
-        <li><a href="index.html#services">Email &amp; Funnels</a></li>
+        <li><a href="https://2swan.in/#services">Website Design</a></li>
+        <li><a href="https://2swan.in/#services">SEO &amp; Local SEO</a></li>
+        <li><a href="https://2swan.in/#services">Google &amp; Meta Ads</a></li>
+        <li><a href="https://2swan.in/#services">Social Media</a></li>
+        <li><a href="https://2swan.in/#services">Video Editing</a></li>
+        <li><a href="https://2swan.in/#services">AI Automation</a></li>
+        <li><a href="https://2swan.in/#services">Copywriting</a></li>
+        <li><a href="https://2swan.in/#services">Graphic Design</a></li>
+        <li><a href="https://2swan.in/#services">E-Commerce</a></li>
+        <li><a href="https://2swan.in/#services">Email &amp; Funnels</a></li>
+        <li><a href="digital-wedding-cards.html">Digital Wedding Cards</a></li>
       </ul>
     </div>
     <div class="f-col">
       <div class="f-col-t">AI Tools</div>
       <ul>
-        <li><a href="index.html#services">WhatsApp Auto-Reply</a></li>
-        <li><a href="index.html#services">GST Bill Generator</a></li>
-        <li><a href="index.html#services">AI Chatbots</a></li>
-        <li><a href="index.html#services">CRM Automation</a></li>
-        <li><a href="index.html#services">Workflow Tools</a></li>
+        <li><a href="https://2swan.in/#services">WhatsApp Auto-Reply</a></li>
+        <li><a href="https://2swan.in/#services">GST Bill Generator</a></li>
+        <li><a href="https://2swan.in/#services">AI Chatbots</a></li>
+        <li><a href="https://2swan.in/#services">CRM Automation</a></li>
+        <li><a href="https://2swan.in/#services">Workflow Tools</a></li>
       </ul>
       <div class="f-col-t" style="margin-top:24px">Company</div>
       <ul>
@@ -856,8 +917,6 @@ nav.solid { padding: 11px 20px; }
 var navEl=document.getElementById('nav');if(!navEl.classList.contains('solid')){var f=function(){navEl.classList.toggle('solid',window.scrollY>60)};f();addEventListener('scroll',f,{passive:true})}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){v.play().catch(function(){})}else v.pause()})},{threshold:.5});
 document.querySelectorAll('video[data-lazy]').forEach(function(v){v.addEventListener('playing',function(){v.classList.add('on')});io.observe(v)});
-var cp=document.getElementById('cp');cp.onclick=function(){if(navigator.clipboard)navigator.clipboard.writeText('yourupi@bank');cp.textContent='Copied'};
-if(/Android|iPhone|iPad/i.test(navigator.userAgent)){var u=document.getElementById('ua');u.style.display='flex';u.textContent='Pay ₹3,000 with UPI app';u.href='upi://pay?pa=yourupi@bank&pn=2%20Swan%20Labs&am=3000&cu=INR&tn=Rajasthan%20Wedding%20wedding%20card%20website'}
 (function(){var vs=document.querySelectorAll('video[data-hover]');if(!vs.length)return;
 var hov=window.matchMedia('(hover:hover) and (pointer:fine)').matches;
 vs.forEach(function(v){v.addEventListener('playing',function(){v.classList.add('on')})});
